@@ -58,7 +58,6 @@ using (BinaryReader br = new BinaryReader(fs, Encoding.Unicode))
         s.LastName = br.ReadString();
         s.Age = br.ReadInt32();
         s.AverageMark = br.ReadDouble();
-
         Console.WriteLine($"{s.Id} {s.FirstName} {s.LastName} {s.Age} {s.AverageMark}");
     }
 }
